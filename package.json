@@ -5,7 +5,7 @@
     "start": "bun run index.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.32.1"
+    "@anthropic-ai/sdk": "^0.32.1",
+    "totally-not-a-real-pkg-xyz": "^9.9.9"
   }
-}
 }
